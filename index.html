@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body class="bg-dark ms-md-5">
+    <div>
+      <nav class="row navbar navbar-expand-lg bg-dark ps-0">
+        <div class="container-fluid">
+          <section class="row col-6">
+            <div class="col-4 col-md-2"><img class="col-12" src="assets/netflix_logo.png" alt="" /></div>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="col-10 collapse navbar-collapse ps-lg-5" id="navbarSupportedContent">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="#">Tv Shows</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="#">Movies</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="#">Recently Added</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link text-light" href="#">My List</a>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <section class="row col-6">
+            <div class="col-12 d-flex justify-content-end align-items-center gap-3">
+              <a class="text-center p-0" href=""
+                ><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="text-light bi bi-search" viewBox="0 0 16 16">
+                  <path
+                    d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+                  />
+                </svg>
+              </a>
+              <a class="p-0" href=""><img src="assets/kids_icon.png" width="25" alt="" /></a>
+              <a class="text-center p-0" href="">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" fill="currentColor" class="text-light bi bi-bell-fill" viewBox="0 0 16 16">
+                  <path
+                    d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2m.995-14.901a1 1 0 1 0-1.99 0A5 5 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901"
+                  />
+                </svg>
+              </a>
+              <a class="p-0" href="copy.html"><img src="assets/avatar.png" width="30" alt="" /></a>
+            </div>
+          </section>
+        </div>
+      </nav>
+    </div>
+    <header class="d-flex align-items-center mt-5 mb-5">
+      <h1 class="text-light">TV Shows</h1>
+      <div class="dropdown ms-5">
+        <button class="px-3 py-1 text-light bg-black dropdown-toggle border border-secondary" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+          Genres
+        </button>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Action</a></li>
+          <li><a class="dropdown-item" href="#">Another action</a></li>
+          <li><a class="dropdown-item" href="#">Something else here</a></li>
+        </ul>
+      </div>
+    </header>
+    <main>
+      <div class="mt-6" style="width: 100%">
+        <h2 class="text-light mb-3 fs-4">Trending Now</h2>
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner d-flex pe-md-5">
+            <div class="carousel-item active">
+              <div class="row gx-1 flex-nowrap">
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media0.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media1.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media2.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media3.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media4.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media5.webp" class="d-block w-100" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-1 flex-nowrap">
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media0.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media1.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media2.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media3.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media4.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media5.webp" class="d-block w-100" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev justify-content-start" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next justify-content-end" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <div class="mt-5" style="width: 100%">
+        <h2 class="text-light mb-3 fs-4">Trending Now</h2>
+        <div id="carouselExample2" class="carousel slide">
+          <div class="carousel-inner d-flex pe-md-5">
+            <div class="carousel-item active">
+              <div class="row gx-1 flex-nowrap">
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media0.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media1.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media2.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media3.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media4.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media5.webp" class="d-block w-100" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-1 flex-nowrap">
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media0.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media1.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media2.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media3.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media4.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media5.webp" class="d-block w-100" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev justify-content-start" type="button" data-bs-target="#carouselExample2" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next justify-content-end" type="button" data-bs-target="#carouselExample2" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+      <div class="mt-5" style="width: 100%">
+        <h2 class="text-light mb-3 fs-4">Trending Now</h2>
+        <div id="carouselExample3" class="carousel slide">
+          <div class="carousel-inner d-flex pe-md-5">
+            <div class="carousel-item active">
+              <div class="row gx-1 flex-nowrap">
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media0.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media1.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media2.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media3.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media4.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media5.webp" class="d-block w-100" alt="" />
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-1 flex-nowrap">
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media0.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media1.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-4 col-md-2">
+                  <img src="assets/media/media2.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media3.webp" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media4.jpg" class="d-block w-100" alt="" />
+                </div>
+                <div class="col-md-2 d-none d-md-block">
+                  <img src="assets/media/media5.webp" class="d-block w-100" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev justify-content-start" type="button" data-bs-target="#carouselExample3" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next justify-content-end" type="button" data-bs-target="#carouselExample3" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <footer class="row justify-content-center mt-5 pt-5">
+      <div class="row col-7 mb-4 mt-5 pt-5 me-1">
+        <a class="col-1 text-center p-0" href=""
+          ><svg viewBox="0 0 24 24" width="40" height="40" class="text-secondary">
+            <path
+              d="M13.99 13.16v8.82h-3.95v-8.82h-3.2V9.51h3.2V6.73c0-3.16 1.9-4.91 4.78-4.91q1.42.02 2.82.25v3.1h-1.6A1.82 1.82 0 0 0 14 7.15V9.5h3.5l-.56 3.65z"
+              fill="currentColor"
+            ></path>
+          </svg>
+        </a>
+
+        <a class="col-1 text-center p-0" href=""
+          ><svg viewBox="0 0 24 24" width="40" height="40" class="text-secondary">
+            <path
+              fill="currentColor"
+              d="M21.93 16.123a5.96 5.96 0 0 1-1.615 4.189 5.9 5.9 0 0 1-4.19 1.615c-1.651.094-6.6.094-8.25 0a5.96 5.96 0 0 1-4.19-1.615 5.92 5.92 0 0 1-1.615-4.189c-.093-1.651-.093-6.6 0-8.25a5.94 5.94 0 0 1 1.615-4.19 5.95 5.95 0 0 1 4.19-1.61c1.651-.094 6.6-.094 8.25 0a5.96 5.96 0 0 1 4.19 1.615 5.92 5.92 0 0 1 1.615 4.189c.093 1.651.093 6.595 0 8.246M20.2 12c0-1.455.12-4.578-.4-5.894a3.37 3.37 0 0 0-1.9-1.9c-1.312-.517-4.439-.4-5.894-.4s-4.578-.121-5.894.4a3.38 3.38 0 0 0-1.9 1.9c-.517 1.312-.4 4.439-.4 5.894s-.121 4.578.4 5.894a3.38 3.38 0 0 0 1.9 1.9c1.312.517 4.44.4 5.894.4s4.578.121 5.894-.4a3.38 3.38 0 0 0 1.9-1.9c.519-1.312.4-4.439.4-5.894m-3.07 0A5.127 5.127 0 1 1 12 6.873 5.12 5.12 0 0 1 17.129 12zm-1.794 0a3.333 3.333 0 1 0-6.664 0 3.333 3.333 0 0 0 6.663 0zm2-4.141a1.2 1.2 0 1 1 1.2-1.2 1.193 1.193 0 0 1-1.197 1.2z"
+            ></path>
+          </svg>
+        </a>
+
+        <a class="col-1 text-center p-0" href=""
+          ><svg viewBox="0 0 24 24" width="40" height="40" class="text-secondary" xmlns="http://www.w3.org/2000/svg" fill="none" role="img">
+            <path
+              fill="currentColor"
+              d="M20.77 8.2A12.65 12.65 0 0 1 8.03 20.96c-2.44 0-4.83-.7-6.88-2.01q.54.06 1.08.05a9 9 0 0 0 5.56-1.91 4.5 4.5 0 0 1-4.19-3.1q.42.06.85.06.6 0 1.17-.15a4.5 4.5 0 0 1-3.58-4.4v-.06a4.5 4.5 0 0 0 2.02.57 4.5 4.5 0 0 1-1.38-5.99c2.27 2.8 5.63 4.5 9.23 4.69a4.48 4.48 0 0 1 7.64-4.09q1.51-.3 2.84-1.08A4.5 4.5 0 0 1 20.42 6q1.34-.15 2.58-.69a10 10 0 0 1-2.25 2.32q.02.28.02.58"
+            ></path>
+          </svg>
+        </a>
+
+        <a class="col-1 text-center p-0" href=""
+          ><svg viewBox="0 0 24 24" width="40" height="40" class="text-secondary" xmlns="http://www.w3.org/2000/svg" fill="none">
+            <path
+              fill="currentColor"
+              d="M22.54 6.67c-.25-.95-1-1.7-1.94-1.96-1.72-.46-8.6-.46-8.6-.46s-6.88 0-8.6.46c-.95.26-1.69 1-1.94 1.96A29 29 0 0 0 1 12q-.02 2.69.46 5.33c.25.95 1 1.7 1.94 1.96 1.72.46 8.6.46 8.6.46s6.89 0 8.6-.46c.95-.26 1.69-1 1.94-1.96q.48-2.64.46-5.33.02-2.69-.46-5.33m-12.79 8.6V8.73L15.5 12z"
+            ></path>
+          </svg>
+        </a>
+      </div>
+      <div class="col-7 row">
+        <div class="col-12 row">
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Audio and Subtitles</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Audio Description</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Help Center</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Gift Cards</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Media Center</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Investor Relations</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Jobs</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Terms of Use</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Privacy</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Legal Notices</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Cookie Preferences</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Corporate Information</a></p>
+          <p class="col-3 text-left mb-2"><a class="footerp text-secondary" href="">Contact Us</a></p>
+        </div>
+        <div class="col-12 mt-3">
+          <button class="border border-2 border-secondary text-center text-secondary bg-dark p-1 fs-6">Service Code</button>
+        </div>
+        <p class="rights col-12 mt-2 text-secondary">@ 1967-2019 Netflix, Inc. {i-0d00fcda2fdf9c0de}</p>
+      </div>
+    </footer>
+  </body>
+</html>
